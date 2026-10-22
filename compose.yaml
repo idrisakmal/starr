@@ -234,7 +234,7 @@ services:
       - HOMEPAGE_VAR_TAUTULLI_API_KEY=${TAUTULLI_API_KEY}
   cloudflared:
     container_name: cloudflared
-    image: cloudflare/cloudflared:latest
+    image: cloudflare/cloudflared:2026.10.3
     command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN}
     restart: always
     environment:
